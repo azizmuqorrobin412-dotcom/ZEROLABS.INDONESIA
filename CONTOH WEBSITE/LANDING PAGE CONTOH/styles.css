@@ -267,16 +267,9 @@ address {
 }
 
 .btn-ghost {
-  background: rgba(
-    128,
-    128,
-    128,
-    0.6
-  ); /* Warna abu dengan opacity 60% */
-  color: var(
-    --color-white
-  ); /* Teks warna putih agar kontras */
-  border: none; /* Menghilangkan garis pinggir / border */
+  background: rgba(128, 128, 128, 0.6) !important;
+  color: #ffffff !important;
+  border: none !important;
 }
 
 .btn-ghost:hover,
