@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <meta
+      name="description"
+      content="Zero Labs Indonesia - Makanan Eksklusif, Elegan & Minimalis"
+    />
+    <title>Zero Labs Indonesia | Kuliner Eksklusif</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav
+      class="nav"
+      role="navigation"
+      aria-label="Navigasi utama"
+    >
+      <div class="nav-container">
+        <a
+          href="#"
+          class="nav-logo"
+          aria-label="Zero Labs Indonesia - Beranda"
+        >
+          <span class="logo-text">Zero Labs</span>
+          <span class="logo-suffix">Indonesia</span>
+        </a>
+        <ul class="nav-menu" role="menubar">
+          <li role="none">
+            <a
+              href="#tentang"
+              class="nav-link"
+              role="menuitem"
+              >Tentang</a
+            >
+          </li>
+          <li role="none">
+            <a
+              href="#keunggulan"
+              class="nav-link"
+              role="menuitem"
+              >Keunggulan</a
+            >
+          </li>
+          <li role="none">
+            <a href="#faq" class="nav-link" role="menuitem"
+              >FAQ</a
+            >
+          </li>
+        </ul>
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Buka menu"
+        >
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero" role="banner">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="gambarhero.jpg"
+          alt="Zero Labs Indonesia - Kuliner Eksklusif"
+          class="hero-image"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-gradient"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-badge" aria-hidden="true">
+          Est. 2026
+        </p>
+        <h1 class="hero-title">
+          Seni Rasa dalam<br /><span class="highlight"
+            >Setiap Gigit</span
+          >
+        </h1>
+        <p class="hero-subtitle">
+          Kuliner eksklusif dengan bahan terpilih, teknik
+          memasak modern, dan estetika minimalis untuk
+          pengalaman bersantap yang tak terlupakan.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/6285119773979?text=Halo%20Zero%20Labs%2C%20saya%20ingin%20memesan%20makanan%20eksklusif%20Anda."
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+            Pesan via WhatsApp
+          </a>
+          <a href="#tentang" class="btn btn-ghost"
+            >Jelajahi Lebih Jauh</a
+          >
+        </div>
+        <div class="hero-trust" aria-label="Social proof">
+          <div class="trust-item">
+            <span class="trust-number">50+</span>
+            <span class="trust-label">Menu Eksklusif</span>
+          </div>
+          <div
+            class="trust-divider"
+            aria-hidden="true"
+          ></div>
+          <div class="trust-item">
+            <span class="trust-number">2.000+</span>
+            <span class="trust-label">Pelanggan Puas</span>
+          </div>
+          <div
+            class="trust-divider"
+            aria-hidden="true"
+          ></div>
+          <div class="trust-item">
+            <span class="trust-number">4.9</span>
+            <span class="trust-label">Rating Google</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <svg
+          class="scroll-mouse"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+        >
+          <rect x="3" y="2" width="18" height="20" rx="9" />
+          <circle
+            cx="12"
+            cy="7"
+            r="1.5"
+            fill="currentColor"
+          >
+            <animate
+              attributeName="cy"
+              values="7;14;7"
+              dur="1.5s"
+              repeatCount="indefinite"
+            />
+            <animate
+              attributeName="opacity"
+              values="1;0;1"
+              dur="1.5s"
+              repeatCount="indefinite"
+            />
+          </circle>
+        </svg>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section
+      id="tentang"
+      class="about"
+      aria-labelledby="about-title"
+    >
+      <div class="container">
+        <header class="section-header">
+          <p class="section-badge">Filosofi Kami</p>
+          <h2 id="about-title" class="section-title">
+            Tentang<br /><span class="highlight"
+              >Zero Labs</span
+            >
+          </h2>
+        </header>
+        <div class="about-content-wrapper">
+          <div class="about-content">
+            <p class="about-text lead">
+              Zero Labs Indonesia lahir dari keinginan
+              menciptakan ruang di mana makanan premium
+              tidak harus berarti formalitas yang kaku.
+            </p>
+            <p class="about-text">
+              Kami percaya kelezatan sejati hadir ketika
+              bahan terbaik bertemu teknik memasak yang
+              dihormati, disajikan dalam kemasan yang
+              minimalis namun penuh makna. Setiap hidangan
+              yang keluar dari dapur kami adalah hasil
+              kolaborasi antara chef berpengalaman, petani
+              lokal yang menyediakan bahan organik, dan
+              komitmen kami untuk
+              <strong>zero-waste kitchen</strong>.
+            </p>
+            <p class="about-text">
+              Nama "Zero Labs" merepresentasikan filosofi
+              kami: kembali ke nol — tanpa bahan pengawet,
+              tanpa MSG, tanpa kompromi. Hanya rasa murni
+              dari bahan yang dihargai.
+            </p>
+            <div class="about-values">
+              <div class="value-item">
+                <div class="value-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path
+                      d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+                    />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </div>
+                <h4>Bahan Premium</h4>
+                <p>
+                  Sourcing langsung dari petani & supplier
+                  terpercaya
+                </p>
+              </div>
+              <div class="value-item">
+                <div class="value-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 6v6l4 2" />
+                  </svg>
+                </div>
+                <h4>Fresh Daily</h4>
+                <p>
+                  Dibuat fresh setiap hari, tanpa frozen
+                  stock
+                </p>
+              </div>
+              <div class="value-item">
+                <div class="value-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path
+                      d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+                    />
+                    <path
+                      d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"
+                    />
+                  </svg>
+                </div>
+                <h4>Zero Waste</h4>
+                <p>
+                  Komitmen ramah lingkungan di setiap proses
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image" aria-hidden="true">
+            <div class="image-frame">
+              <img
+                src="hero-image.jpg"
+                alt="Zero Labs Kitchen"
+                class="about-img"
+                loading="lazy"
+              />
+              <div
+                class="image-accent"
+                aria-hidden="true"
+              ></div>
+            </div>
+            <div class="experience-badge">
+              <span class="badge-number">12+</span>
+              <span class="badge-text"
+                >Tahun<br />Pengalaman</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keunggulan / Menu Unggulan Section -->
+    <section
+      id="keunggulan"
+      class="features"
+      aria-labelledby="features-title"
+    >
+      <div class="container">
+        <header class="section-header">
+          <p class="section-badge">Keunggulan Kami</p>
+          <h2 id="features-title" class="section-title">
+            Menu<br /><span class="highlight"
+              >Unggulan</span
+            >
+          </h2>
+          <p class="section-subtitle">
+            Kreasi terbaik dari dapur kami, dipilih khusus
+            untuk pengalaman rasa premium
+          </p>
+        </header>
+        <div class="features-grid" role="list">
+          <article class="feature-card" role="listitem">
+            <div class="feature-media" aria-hidden="true">
+              <img
+                src="Wagyu.jpg"
+                alt="Wagyu A5 Experience"
+                class="feature-img"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                "
+              />
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">
+                Wagyu A5 Experience
+              </h3>
+              <p class="feature-desc">
+                Daging Wagyu A5 Jepang grade tertinggi,
+                disajikan dengan tiga variasi saus khas:
+                truffle, black pepper, dan yuzu kosho.
+              </p>
+              <div class="feature-meta">
+                <span class="feature-price"
+                  >Rp 850.000</span
+                >
+                <span class="feature-tag">Best Seller</span>
+              </div>
+            </div>
+          </article>
+          <article class="feature-card" role="listitem">
+            <div class="feature-media" aria-hidden="true">
+              <img
+                src="Lobster.jpg"
+                alt="Lobster Thermidor"
+                class="feature-img"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                "
+              />
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">
+                Lobster Thermidor
+              </h3>
+              <p class="feature-desc">
+                Lobster segar ukuran jumbo dipanggang dengan
+                saus thermidor krimis, keju gruyère, dan
+                sentuhan brandy premium.
+              </p>
+              <div class="feature-meta">
+                <span class="feature-price"
+                  >Rp 620.000</span
+                >
+                <span class="feature-tag"
+                  >Chef's Choice</span
+                >
+              </div>
+            </div>
+          </article>
+          <article class="feature-card" role="listitem">
+            <div class="feature-media" aria-hidden="true">
+              <img
+                src="risotto truffle.jpg"
+                alt="Risotto Truffle Nero"
+                class="feature-img"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                "
+              />
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">
+                Risotto Truffle Nero
+              </h3>
+              <p class="feature-desc">
+                Arborio rice masak perlahan dengan kaldu
+                jamur porcini, truffle hitam Italia, dan
+                parmesan aged 36 bulan.
+              </p>
+              <div class="feature-meta">
+                <span class="feature-price"
+                  >Rp 380.000</span
+                >
+                <span class="feature-tag">Vegetarian</span>
+              </div>
+            </div>
+          </article>
+          <article class="feature-card" role="listitem">
+            <div class="feature-media" aria-hidden="true">
+              <img
+                src="Chocolatte.avif"
+                alt="Valrhona Chocolate Fondant"
+                class="feature-img"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                "
+              />
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">
+                Valrhona Chocolate Fondant
+              </h3>
+              <p class="feature-desc">
+                70% dark chocolate Valrhona, vanilla bean
+                gelato, cocoa nibs, gold leaf — penutup
+                sempurna.
+              </p>
+              <div class="feature-meta">
+                <span class="feature-price"
+                  >Rp 180.000</span
+                >
+                <span class="feature-tag">Signature</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div
+          class="features-cta"
+          style="text-align: center; margin-top: 3rem"
+        >
+          <a
+            href="https://wa.me/6285119773979?text=Halo%20Zero%20Labs%2C%20saya%20ingin%20memesan%20menu%20unggulan%20Anda."
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+            Pesan Sekarang via WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section
+      id="faq"
+      class="faq"
+      aria-labelledby="faq-title"
+    >
+      <div class="container">
+        <header class="section-header">
+          <p class="section-badge">Pertanyaan Umum</p>
+          <h2 id="faq-title" class="section-title">
+            Frequently<br /><span class="highlight"
+              >Asked Questions</span
+            >
+          </h2>
+        </header>
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              Bagaimana cara memesan makanan di Zero Labs?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Anda bisa memesan langsung via WhatsApp kami
+                di
+                <a
+                  href="https://wa.me/6285119773979"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >085119773979</a
+                >. Tim kami akan merespons dalam 1x24 jam
+                untuk konfirmasi pesanan, estimasi waktu
+                siap, dan detail pengiriman.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              Apakah makanan dibuat fresh setiap hari?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Ya, absolut. Semua hidangan kami dibuat
+                fresh pada hari yang sama (made-to-order).
+                Kami tidak menggunakan frozen stock atau
+                bahan pengawet. Bahan baku disiapkan pagi
+                hari dari supplier terpercaya.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              Apakah ada opsi vegetarian/vegan?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Tentu. Kami menyediakan menu vegetarian
+                seperti Risotto Truffle Nero, dan bisa
+                menyesuaikan menu vegan atas permintaan
+                sebelumnya. Silakan chat kami via WhatsApp
+                untuk konsultasi menu khusus.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              Berapa lama estimasi pengiriman?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Terlokasi di Jakarta Pusat, pengiriman dalam
+                kota umumnya 45-90 menit tergantung lokasi
+                dan traffic. Untuk area luar Jakarta, kami
+                menggunakan jasa cold-chain logistics dengan
+                estimasi 1-2 hari kerja.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              Apakah bisa custom menu untuk acara khusus?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Bisa. Kami melayani private dining,
+                corporate gift, hingga custom menu untuk
+                ulang tahun/anniversary/proposal. Minimal
+                pemesanan 7 hari sebelum acara. Hubungi
+                WhatsApp kami untuk konsultasi.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              Bagaimana kebijakan alergen?
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Kami sangat serius soal alergen. Setiap menu
+                dilengkapi informasi alergen lengkap
+                (kacang, susu, gluten, seafood, dll). Mohon
+                informasikan alergi spesifik saat pemesanan
+                agar kami bisa menyiapkan aman.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="logo-text">Zero Labs</span>
+            <span class="logo-suffix">Indonesia</span>
+            <p class="footer-tagline">
+              Seni Rasa dalam Setiap Gigit
+            </p>
+            <div
+              class="social-links"
+              aria-label="Media sosial"
+            >
+              <a
+                href="https://wa.me/6285119773979"
+                class="social-link"
+                aria-label="WhatsApp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://instagram.com/zerolabs.indonesia"
+                class="social-link"
+                aria-label="Instagram"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5"
+                    ry="5"
+                  />
+                  <path
+                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                  />
+                  <line
+                    x1="17.5"
+                    y1="6.5"
+                    x2="17.51"
+                    y2="6.5"
+                  />
+                </svg>
+              </a>
+              <a
+                href="mailto:hello@zerolabs.id"
+                class="social-link"
+                aria-label="Email"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Navigasi</h4>
+            <nav aria-label="Navigasi footer">
+              <ul>
+                <li><a href="#tentang">Tentang Kami</a></li>
+                <li>
+                  <a href="#keunggulan">Menu Unggulan</a>
+                </li>
+                <li><a href="#faq">FAQ</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="footer-links">
+            <h4>Layanan</h4>
+            <nav aria-label="Layanan footer">
+              <ul>
+                <li><a href="#">Private Dining</a></li>
+                <li><a href="#">Corporate Gift</a></li>
+                <li><a href="#">Custom Menu</a></li>
+                <li><a href="#">Gift Voucher</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="footer-contact">
+            <h4>Kontak Kami</h4>
+            <div class="footer-contact-list">
+              <div class="footer-contact-item">
+                <div
+                  class="footer-contact-icon"
+                  aria-hidden="true"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <p class="footer-contact-label">
+                    WhatsApp
+                  </p>
+                  <a
+                    href="https://wa.me/6285119773979"
+                    class="footer-contact-value"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >0851 1977 3979</a
+                  >
+                </div>
+              </div>
+              <div class="footer-contact-item">
+                <div
+                  class="footer-contact-icon"
+                  aria-hidden="true"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    />
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    />
+                    <line
+                      x1="17.5"
+                      y1="6.5"
+                      x2="17.51"
+                      y2="6.5"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <p class="footer-contact-label">
+                    Instagram
+                  </p>
+                  <a
+                    href="https://instagram.com/zerolabs.indonesia"
+                    class="footer-contact-value"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >@zerolabs.indonesia</a
+                  >
+                </div>
+              </div>
+              <div class="footer-contact-item">
+                <div
+                  class="footer-contact-icon"
+                  aria-hidden="true"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="footer-contact-label">Lokasi</p>
+                  <p class="footer-contact-value">
+                    Jl. Sudirman No. 88, Karet Tengsin<br />Tanah
+                    Abang, Jakarta Pusat 10220
+                  </p>
+                </div>
+              </div>
+              <div class="footer-contact-item">
+                <div
+                  class="footer-contact-icon"
+                  aria-hidden="true"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="footer-contact-label">
+                    Jam Operasional
+                  </p>
+                  <p class="footer-contact-value">
+                    Sen–Jumat: 09:00–21:00 WIB<br />Sab–Minggu:
+                    10:00–20:00 WIB
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Zero Labs Indonesia. Semua hak cipta
+            dilindungi.
+          </p>
+          <p>
+            Dibuat dengan ❤️ untuk pecinta kuliner sejati
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div
+      id="toast"
+      class="toast"
+      role="alert"
+      aria-live="polite"
+      hidden
+    >
+      <div class="toast-content">
+        <svg
+          class="toast-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+          <polyline points="22 4 12 14.01 9 11.01" />
+        </svg>
+        <span class="toast-message"></span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
